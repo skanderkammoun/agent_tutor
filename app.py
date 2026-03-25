@@ -70,6 +70,8 @@ async def tester_streaming_api():
 if __name__ == "__main__":
     # Pour Windows, évite certaines erreurs liées à asyncio
     import sys
+import utils.transport
+import utils.session
     if sys.platform == "win32":
         asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
         
